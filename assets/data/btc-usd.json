@@ -1,9 +1,9 @@
 {
   "symbol": "BTC-USD",
-  "price": 47991.105,
+  "price": 47931.275,
   "currency": "USD",
   "source": "coinbase",
   "source_url": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
-  "fetched_at": "2026-12-13T03:11:42.178737+00:00",
+  "fetched_at": "2026-12-13T18:00:51.397571+00:00",
   "url": "https://coinguides.org/tools/satoshi-converter/"
 }
